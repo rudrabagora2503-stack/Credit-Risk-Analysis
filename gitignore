@@ -1,0 +1,21 @@
+# Python and local settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.ipynb_checkpoints/
+
+# Generated results and local source data
+/outputs/
+/data/raw/
+credit_risk_dataset.csv
+
+# Local Power BI files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Operating system files
+Thumbs.db
+.DS_Store
